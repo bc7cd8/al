@@ -1,0 +1,65 @@
+*{
+    margin: 0;padding: 0;box-sizing: border-box;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(9, 241, 175);
+overflow: hidden;
+}
+.contr{
+   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    gap: 20px;
+    height: 90vh;
+}
+h1{
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    opacity: 0;
+}
+.im{  
+position: relative;
+background-repeat: no-repeat;
+background-size:cover ;
+background-position: center;
+    flex-grow: 1;
+    height: 90%;
+    background-color: rgb(66, 67, 63);
+    border-radius: 50px;
+   transition:  0.8s ;
+    cursor: pointer;
+}
+.contr div:nth-child(1){
+background-image: url(IMG-20250420-WA0011.jpg);
+}
+.contr div:nth-child(2){
+background-image: url(IMG-20250606-WA0006.jpg);
+}
+.contr div:nth-child(3){
+background-image: url(IMG_٢٠٢٤٠١١١_١٩٢٣٠٣.jpg);
+}
+.contr div:nth-child(4){
+background-image: url(IMG_٢٠٢٤٠٤١٧_١٥٤٣٣١.jpg);
+}
+.contr div:nth-child(5){
+background-image: url(IMG_٢٠٢٥٠٤١٨_١٨٢١٥٩.jpg);
+}
+.im:hover{
+    flex-grow: 5;
+    height: inherit;
+
+
+
+    -m;
+}
+.im:hover h1{
+   opacity: 1;
+}
